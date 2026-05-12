@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Nivel de satisfaccion</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <main>
+        <form id="formulario">
+            <h1>satisfacción de los cliente</h1>
+
+            <label for="nombre">Nombre del cliente</label>
+            <input type="text" id="nombre">
+
+            <label for="sucursal">Sucursal</label>
+            <input type="text" id="sucursal">
+
+            <h2>Criterios</h2>
+            
+    <div class="fila encabezado">
+        <span>Criterio</span>
+        <span>Puntaje</span>
+        <span>Peso</span>
+    </div>
+    <div class="fila">
+        <span>Calidad de la comida</span>
+        <input type="number" id="puntaje1" value="1" min="1" max="5">
+        <input type="number" id="peso1" value="15" min="0" max="100">
+    </div>
+
+    <div class="fila">
+        <span>Atención del personal</span>
+        <input type="number" id="puntaje2" value="1" min="1" max="5">
+        <input type="number" id="peso2" value="20" min="0" max="100">
+    </div>
+
+    <div class="fila">
+        <span>Tiempo de espera</span>
+        <input type="number" id="puntaje3" value="1" min="1" max="5">
+        <input type="number" id="peso3" value="30" min="0" max="100">
+    </div>
+
+    <div class="fila">
+        <span>Limpieza del local</span>
+        <input type="number" id="puntaje4" value="1" min="1" max="5">
+        <input type="number" id="peso4" value="25" min="0" max="100">
+    </div>
+
+    <div class="fila">
+        <span>Relación precio/calidad</span>
+        <input type="number" id="puntaje5" value="1" min="1" max="5">
+        <input type="number" id="peso5" value="10" min="0" max="100">
+    </div>
+
+            <button type="button" id="btnCalcular">Calcular satisfacción</button>
+
+            <div id="errores"></div>
+            <div id="resultado">Aquí se mostrará el resultado.</div>
+        </form>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
